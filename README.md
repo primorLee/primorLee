@@ -15,6 +15,8 @@ Open-source contributor focused on AI agents, multimodal learning, world models,
 
 | Project | What it is |
 |---|---|
+| [JEV-WAM](https://github.com/primorLee/JEV-WAM) | **World Action Model** for zero-shot cross-embodiment in-context imitation from bare-hand human videos via a shared virtual-gripper action space (EGO) & closed-loop VLM selector (JEV), with zero paired human-robot data ([arXiv:2612.09104](https://arxiv.org/abs/2612.09104) · [Project Page](https://primorlee.github.io/JEV-WAM/)). |
+| [I-WAM](https://github.com/primorLee/I-WAM) | **World Action Model** for data-efficient in-context learning from single human RGB videos with explicitly supervised interaction tokens (region, state, relation) ([Project Page](https://primorlee.github.io/I-WAM/)). |
 | [agent-workflow-platform](https://github.com/primorLee/agent-workflow-platform) | Open-source starter stack for agent products: desktop client, control plane, workers, multi-agent workflows, admin, mobile. |
 | [PRman](https://github.com/primorLee/PRman) | Codex-native, scorer-backed readiness decisions for code changes. |
 | [claude-stable-egress](https://github.com/primorLee/claude-stable-egress) | Fixed-egress, self-healing proxy path for Claude on remote Windows machines, plus a deploy/diagnose agent skill. |
