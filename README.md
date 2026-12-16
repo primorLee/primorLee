@@ -1,17 +1,7 @@
 # primorLee
 
-Open-source contributor focused on AI agents, multimodal learning, world models, and reliable machine-learning infrastructure.
 
-专注于 AI Agent、多模态学习、世界模型，以及可靠的机器学习基础设施。
-
-### Focus · 方向
-
-- AI agents and workflow reliability · Agent 与工作流可靠性
-- Multimodal model training and inference · 多模态模型训练与推理
-- World models and reinforcement-learning systems · 世界模型与强化学习系统
-- ML data pipelines and infrastructure correctness · 机器学习数据管线与基础设施正确性
-
-### Projects · 项目
+### Projects 
 
 | Project | What it is |
 |---|---|
