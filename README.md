@@ -9,9 +9,6 @@
   Turns video games into long-horizon simulation environments for robots.<br>
   [Project page](https://primorlee.github.io/Game2Sim/) · [Code](https://github.com/primorLee/Game2Sim)
 
-- **RUALang: A Unified Infrastructure for the Robot-Use Agent Era, Rebuilt on a Native Programming Language**<br>
-  A programming language in which robot-use agents write their programs, with a compiler that reads each line as the model writes it.<br>
-  [Project page](https://primorlee.github.io/RUALang/) · [Repository](https://github.com/primorLee/RUALang)
 
 **World models and robot policies**
 
