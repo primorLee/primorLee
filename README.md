@@ -28,10 +28,6 @@ I work on robot learning: world action models, in-context imitation from human v
   In-context imitation from one bare-hand video, with fixed robot weights.<br>
   [Project page](https://primorlee.github.io/JEV-WAM/) · [arXiv](https://arxiv.org/abs/2612.09104) · [Code](https://github.com/primorLee/JEV-WAM)
 
-- **P-Space: Can Post-Training Teach World Models Physics?**<br>
-  Tests whether fine-tuning a video world model teaches it gravity or only a change of speed.<br>
-  [Project page](https://primorlee.github.io/P-Space/) · [Repository](https://github.com/primorLee/P-Space)
-
 ## Open source
 
 - [solved-jepa-robotics](https://github.com/primorLee/solved-jepa-robotics): one 7.87M-parameter visual policy for 92 tasks across six physics simulators.
