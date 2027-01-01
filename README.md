@@ -1,6 +1,5 @@
 # Wenzhen Li
 
-I work on robot learning: world action models, in-context imitation from human videos, and robot-use agents.
 
 ## Research
 
@@ -20,9 +19,6 @@ I work on robot learning: world action models, in-context imitation from human v
   A vision-language model that writes the weights of a closed-loop visual policy from an instruction and a few scene images.<br>
   [Project page](https://primorlee.github.io/NetScribe/) · [arXiv](https://arxiv.org/abs/2612.40615) · [Code](https://github.com/primorLee/NetScribe)
 
-- **I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens**<br>
-  Conditions a frozen world action model on interaction tokens extracted from a single human video.<br>
-  [Project page](https://primorlee.github.io/I-WAM/) · [arXiv](https://arxiv.org/abs/2612.21000) · [Code](https://github.com/primorLee/I-WAM)
 
 - **JEV-WAM: In-Context Learning from Human Ego Demonstrations**<br>
   In-context imitation from one bare-hand video, with fixed robot weights.<br>
